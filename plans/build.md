@@ -1,6 +1,6 @@
-October 23 3:44 PM 
-- setup git, jj, folder split 
-- looked at part ordering list. 
+October 23 3:44 PM
+- setup git, jj, folder split
+- looked at part ordering list.
 - https://www.instructables.com/Building-a-Handwired-Keyboard/
 - basic parts list
     - x50 MX style switches. I'm using Alpaca V2s for this project.
@@ -11,3 +11,10 @@ October 23 3:44 PM
 October 24 6:44 PM
 - started project proposal
 - researched parts and devised basic plan.
+
+November 2 1:38 PM 
+Bought parts:
+- switches
+- amoeba king pcbs
+- kailh hot swap sockets
+- 
