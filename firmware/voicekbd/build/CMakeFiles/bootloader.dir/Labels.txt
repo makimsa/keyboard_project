@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/Users/makimsa/Desktop/Classes/1 CS 3651/keyboard_project/firmware/voicekbd/build/CMakeFiles/bootloader
+/Users/makimsa/Desktop/Classes/1 CS 3651/keyboard_project/firmware/voicekbd/build/CMakeFiles/bootloader.rule
+/Users/makimsa/Desktop/Classes/1 CS 3651/keyboard_project/firmware/voicekbd/build/CMakeFiles/bootloader-complete.rule
+/Users/makimsa/Desktop/Classes/1 CS 3651/keyboard_project/firmware/voicekbd/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/Users/makimsa/Desktop/Classes/1 CS 3651/keyboard_project/firmware/voicekbd/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/Users/makimsa/Desktop/Classes/1 CS 3651/keyboard_project/firmware/voicekbd/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/Users/makimsa/Desktop/Classes/1 CS 3651/keyboard_project/firmware/voicekbd/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/Users/makimsa/Desktop/Classes/1 CS 3651/keyboard_project/firmware/voicekbd/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/Users/makimsa/Desktop/Classes/1 CS 3651/keyboard_project/firmware/voicekbd/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/Users/makimsa/Desktop/Classes/1 CS 3651/keyboard_project/firmware/voicekbd/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule
